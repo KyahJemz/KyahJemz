@@ -1,115 +1,75 @@
-
-##
-<h1 align="center"> Hi, I'm Stephen Regan James Bacolod Layson <img src="https://media.giphy.com/media/pr1dbVONbGeVvSiECh/giphy.gif" width="50"></h1>
-
-<img align='right' src="https://media.giphy.com/media/jdPMeyv9rn0hZHh8n9/giphy.gif" width="230">
-
-<h3 align="center" > SRJ Layson | KyahJemz</h3>
+<h1 align="center">
+  Stephen Regan James Bacolod Layson
+  <img src="https://media.giphy.com/media/pr1dbVONbGeVvSiECh/giphy.gif" width="36" alt="Wave" />
+</h1>
 
 <p align="center">
-	<a href="https://www.facebook.com/kyahjemz/"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat-square&logo=Facebook&logoColor=white"></img></a>
-	&nbsp&nbsp
-	<a href="https://www.linkedin.com/in/kyahjemz/"> <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat-squar&logo=linkedin&logoColor=white"></img></a>
-	&nbsp&nbsp
-	<a href="mailto:jameslayson.0@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"></img></a>
+  <strong>Stephen</strong> at work, <code>KyahJemz</code> on the internet.
 </p>
-
-<p align="center"> 
-	<img src="https://komarev.com/ghpvc/?username=KyahJemz&label=Profile%20views&color=0e75b6&style=flat" alt="comethalley" />
-</p>
-
-- 📫  How to reach me **jameslayson.0@gmail.com**
-- 📫  How to reach me **s.stephen.layson@sscr.edu**
-- 📫  How to reach me **stephenreganjames.layson@gmail.com**
-
-<br>
 
 <p align="center">
-	<a href="https://github.com/KyahJemz/KyahJemz/blob/main/SRJLayson-CV.pdf">[ Resume / CV ]</a>
-	&nbsp&nbsp
-	<a href="https://github.com/KyahJemz/KyahJemz/blob/main/SRJLayson-CV.pdf">[ Certificates ]</a>
+  DevOps / Full-Stack Engineer • AWS • backend, infra, and delivery
 </p>
-  
----
-## <img src="https://media.giphy.com/media/60WcGA7PcpqB53IxNf/giphy.gif" width="50"> About me
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/kyahjemz/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jameslayson.0@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="./srj-layson_04-19-26.pdf">
+    <img src="https://img.shields.io/badge/Resume-PDF-2f2f2f?style=flat-square&logo=readme&logoColor=white" alt="Resume PDF" />
+  </a>
+</p>
 
-Hello, I am Stephen.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KyahJemz&label=Profile%20views&color=0e75b6&style=flat" alt="KyahJemz profile views" />
+</p>
 
-Graduated BS Information Technology in San Sebastian College - Recoletos de Cavite
+<p align="center">
+  <img src="https://media.giphy.com/media/jdPMeyv9rn0hZHh8n9/giphy.gif" width="200" alt="Coding GIF" />
+</p>
 
-- Motivated and always willing to learn new things
-- Independent and self-sufficient in handling tasks
-- Collaborative and able to work in teams or groups
-- Willing to learn
+I build and operate web platforms, internal tooling, and deployment workflows for startup teams. The strongest part of my work is still full-stack engineering plus DevOps: shipping product, handling infrastructure decisions, and keeping delivery moving without making the stack louder than it needs to be.
 
-Mobile Development 
-- Java
+I like calm systems, clean handoffs, and practical engineering.
 
-Web Development 
-- PHP: CodeIgniter 3
-- JavaScript: Next.js, React.js, Nest.js, Node.js, TypeScript
-- HTML
-- CSS: SCSS
-- Vanilla JavaScript
-- Vanilla PHP
+## Primary Focus
 
-Software Development
-- C++
+- Full-stack engineering for startup products, internal platforms, and delivery-heavy builds
+- DevOps ownership across cloud deployment, CI/CD, container workflows, and production support
+- Backend and service work that connects product logic, infrastructure, and real-world operations
 
-Game Development
-- C#: Unity
-- LUA: Roblox Studio
-- JAVASCRIPT: Browser games
+## Strong Working Areas
 
-Database 
-- MySQL
-- MSSQL
-- SQLite
-- MongoDB
-- Firebase
-- PostgreSQL
+- **Backend and services:** Node.js, TypeScript, NestJS, Express.js, Fastify, PHP, REST APIs, gRPC, WebSockets, Go, Python
+- **Frontend and product delivery:** React, Next.js, Vite, Tailwind CSS, Laravel, Blade, CodeIgniter 3
+- **Data and infrastructure:** PostgreSQL, MongoDB, MySQL, Redis, AWS, Docker, Docker Compose, Nginx, GitHub Actions, PM2
+- **Systems and integration:** internal tooling, server-management workflows, real-time systems, device integration, serial communications, startup operations support
 
-Others 
-- Google app scripts
-  
-```javascript
-const KyahJemz = {
+## Supporting Knowledge
 
-	Code: [ "Javascript", "PHP", "HTML", "CSS", "C#", "Java", "C++" ],
+- FastAPI, embeddings, vectorization, vector-search workflows, and ChromaDB-backed RAG systems
+- Torch, CUDA, Ollama, STT, VAD, TTS, and lighter AI-runtime engineering work
+- Networking fundamentals and Kubernetes concepts
 
-	Frameworks: [ "Codeigniter 3", "Next.js", "React.js" ],
+## Current Work Lens
 
-	Database: [ "MySQL", "Firebase", "MongoDB", "SQLite", "MSSQL" ],
+- At KOOYA!, my work leans into full-stack delivery, DevOps ownership, internal tooling, and server-management workflows.
+- Recent systems work includes a controller-led AI call runtime with Go orchestration, Python workers, REST and WebSocket ingress, and internal gRPC service boundaries across STT, VAD, routing, response, and TTS flows.
+- Earlier work includes smart locker hardware integrations, hotel and flight booking backend work, and a mix of older PHP stacks alongside newer TypeScript-heavy systems.
 
-	Areas: {
+## Working Style
 
-		"Mobile App Development" : {
-			"Knowledge": [ "Java", "XML", "SQLite", "Firebase" ],
-		},
+- I prefer practical systems over loud architecture.
+- I care about stable deploys, good operational flow, and tools that still make sense after the hype dies down.
+- Startup environments trained me to move across backend, infra, ops, automation, and internal builds without losing the plot.
 
-		"Web App Development" : {
-			"Knowledge": [ "PHP", "JavaScript", "HTML", "CSS", "MongoDB", "MySQL" ],
-			"Frameworks": [ "CodeIgniter 3", "React.Js", "Next.Js", "Node.Js", "Laravel"]
-		},
+## Contact
 
-		"Software Development": {
-			"Knowledge": [ "Visual Basic", "Java", "C#", "MSSQL" ],  
-		},
-
-		"Game Development": {
-			"Type": {
-				"Unity": [ "C#" ],
-				"Browser": [ "Javascript" ],
-				"Roblox Studio": [ "Lua" ],
-			},  
-		},
-
-		"Others": {
-			"Google apps scripts": [ "Google Sheets", ],
-		},
-
-	about: "I am an aspiring developer."
-}
-
-```
+- Primary: `jameslayson.0@gmail.com`
+- Also active on: `stephenreganjames.layson@gmail.com`, `s.stephen.layson@sscr.edu`
+- [LinkedIn](https://www.linkedin.com/in/kyahjemz/)
+- [GitHub](https://github.com/KyahJemz)
+- [Resume PDF](./srj-layson_04-19-26.pdf)
