@@ -1,6 +1,6 @@
 # Stephen Regan James Bacolod Layson
 
-Full Stack Developer & Cloud Infrastructure Engineer · AI Engineer, based in Trece Martires, Cavite, Philippines.
+Full Stack Developer & Cloud Infrastructure Engineer & AI Engineer, based in Trece Martires, Cavite, Philippines.
 
 This document is the narrative reference for public-facing profile updates.
 
@@ -31,7 +31,7 @@ That background shapes how I choose infrastructure. I select Amazon ECS, EC2 or 
 ### KOOYA!
 
 **Full Stack Developer & Cloud Infrastructure Engineer**
-Sep 2025 – Present
+Sep 2025 - Present
 
 - Leads full stack delivery and AWS infrastructure across multiple products
 - Builds CI/CD pipelines, deployment workflows and internal tooling
@@ -41,7 +41,7 @@ Sep 2025 – Present
 - Makes infrastructure decisions based on workload fit and cost
 
 **Full Stack Developer**
-Mar 2025 – Sep 2025
+Mar 2025 - Sep 2025
 
 - Built production features using NestJS, Next.js and React
 - Designed and improved PostgreSQL and MongoDB schemas for evolving product needs
@@ -50,7 +50,7 @@ Mar 2025 – Sep 2025
 ### Independent Consulting
 
 **Full Stack & Cloud Engineer**
-Dec 2025 – Present
+Dec 2025 - Present
 
 - Delivers startup products from architecture through deployment on cost-efficient infrastructure
 - SmartStorePH: multi-tenant, local-first point-of-sale platform that keeps operating offline and synchronises when connectivity returns
@@ -59,27 +59,27 @@ Dec 2025 – Present
 ### AIQUE Innovation Technology Corporation
 
 **Junior Full-Stack Developer**
-Jul 2024 – Sep 2025
+Jul 2024 - Sep 2025
 
 - Built a hardware controller SDK for smart locker systems
 - Integrated NFC readers, bill acceptors, card dispensers and locker control boards over serial communications
 - Built backend services for hotel and flight booking using NestJS, PostgreSQL and Redis
 
 **Back End Developer Intern**
-Feb 2024 – Jul 2024
+Feb 2024 - Jul 2024
 
 - Completed a backend engineering internship before joining as a junior developer
 
 ### Independent Developer
 
-Aug 2020 – Dec 2024
+Aug 2020 - Dec 2024
 
 - Delivered web, mobile and database applications end to end across freelance and academic projects
 - Worked across older PHP stacks and newer TypeScript-first architectures depending on project needs
 
 ## Education
 
-Bachelor of Science in Information Technology, San Sebastian College – Recoletos de Cavite (Sep 2020 – Jun 2024)
+Bachelor of Science in Information Technology, San Sebastian College - Recoletos de Cavite (Sep 2020 - Jun 2024)
 
 ## Professional Direction
 
