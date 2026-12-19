@@ -1,73 +1,86 @@
 # Stephen Regan James Bacolod Layson
 
-DevOps / Full-Stack Engineer based in Trece Martires, Cavite, Philippines.
+Full Stack Developer & Cloud Infrastructure Engineer · AI Engineer, based in Trece Martires, Cavite, Philippines.
 
-This document is the clean narrative reference for public-facing profile updates.
+This document is the narrative reference for public-facing profile updates.
 
 ## Summary
 
-I build and operate web platforms, internal tooling, and deployment workflows in startup environments. My strongest work sits at the overlap of full-stack product delivery and DevOps ownership, especially when the job includes shipping, deployment, operational support, and the practical decisions in between.
+I design, build and operate production systems end to end: the architecture, the product and the infrastructure it runs on. I have been building software since 2020, starting on bare metal servers before moving into AWS.
 
-I work best in teams that need someone who can move between product engineering, backend systems, infrastructure, and internal tooling without overcomplicating the stack.
+That background shapes how I choose infrastructure. I select Amazon ECS, EC2 or a VPS according to what the workload needs and what it costs, so teams do not pay for services they do not fully use. I also work as an AI engineer, deploying and managing self-hosted language models inside production systems.
 
 ## Primary Focus
 
-- Full-stack engineering for startup products and internal platforms
-- DevOps ownership across cloud delivery, CI/CD, containerized deployments, and production support
-- Backend and service work that connects product logic, infrastructure, and operational needs
+- Full stack engineering for products and internal platforms, from architecture through delivery
+- Cloud infrastructure ownership across AWS, CI/CD, containerised deployments and production operations
+- System architecture designed from the ground up, including data models, multi-tenancy and database isolation
+- AI engineering with self-hosted models, orchestration and integration into production systems
 
-## Strong Working Areas
+## Technical Areas
 
-- **Backend and services:** Node.js, TypeScript, NestJS, Express.js, Fastify, PHP, REST APIs, gRPC, WebSockets, Go, Python
-- **Frontend and delivery:** React, Next.js, Vite, Tailwind CSS, Laravel, Blade, CodeIgniter 3
-- **Data and infra:** PostgreSQL, MongoDB, MySQL, Redis, AWS, Docker, Docker Compose, Nginx, GitHub Actions, PM2
-- **Systems and integration:** internal tooling, server-management workflows, real-time application support, device integration, serial communications
+- **Backend and services:** Node.js, TypeScript, NestJS, Express.js, Fastify, PHP, Go, Python, REST APIs, gRPC, WebSockets
+- **Frontend and delivery:** React, Next.js, React Native, Vite, Tailwind CSS, Laravel
+- **Data:** PostgreSQL (including row-level security), MongoDB, MySQL, Redis, BullMQ
+- **Cloud and DevOps:** AWS (ECS, EC2, ECR, ALB, S3, CloudFront), Docker, Docker Compose, GitHub Actions, Nginx, Linux, Cloudflare
+- **AI engineering:** local LLMs, Ollama, model orchestration, RAG with embeddings and vector search, speech pipelines (STT, VAD, TTS)
+- **Networking and integration:** SIP, Kamailio, RTPengine, device integration, serial communications
 
-## Supporting Knowledge
-
-- FastAPI, embeddings, vectorization, vector-search workflows, and ChromaDB-backed RAG systems
-- Torch, CUDA, Ollama, STT, VAD, TTS, and lighter AI-runtime engineering work
-- Networking fundamentals and Kubernetes concepts
-
-## Experience Snapshot
+## Experience
 
 ### KOOYA!
 
-**Full Stack Developer & DevOps Engineer**  
-Sep 2025 - Present
+**Full Stack Developer & Cloud Infrastructure Engineer**
+Sep 2025 – Present
 
-- Leads full-stack delivery and DevOps work across startup products and internal platforms
-- Builds deployment workflows, CI/CD pipelines, and internal tools for operational support
-- Supports server-management and controller-style internal tooling, including Go-based work alongside TypeScript services
-- Contributes to production support, backend architecture, and practical infrastructure decisions based on product fit and cost
+- Leads full stack delivery and AWS infrastructure across multiple products
+- Builds CI/CD pipelines, deployment workflows and internal tooling
+- Built a custom SIP session border controller with a management dashboard
+- Deploys and manages self-hosted AI systems in production
+- Administers engineering workflows for a team of more than ten developers
+- Makes infrastructure decisions based on workload fit and cost
 
-**Full Stack Developer**  
-Mar 2025 - Sep 2025
+**Full Stack Developer**
+Mar 2025 – Sep 2025
 
-- Built production features using NestJS, Next.js, and React
+- Built production features using NestJS, Next.js and React
 - Designed and improved PostgreSQL and MongoDB schemas for evolving product needs
-- Expanded into broader DevOps and architecture responsibilities through delivery work
+- Expanded into infrastructure and architecture responsibilities through delivery work
+
+### Independent Consulting
+
+**Full Stack & Cloud Engineer**
+Dec 2025 – Present
+
+- Delivers startup products from architecture through deployment on cost-efficient infrastructure
+- SmartStorePH: multi-tenant, local-first point-of-sale platform that keeps operating offline and synchronises when connectivity returns
+- LoroPH: multi-tenant rewards platform with tenant isolation enforced at the database level
 
 ### AIQUE Innovation Technology Corporation
 
-**Jr. Full-Stack Developer**  
-Jul 2024 - Sep 2025
+**Junior Full-Stack Developer**
+Jul 2024 – Sep 2025
 
-- Built hardware-controller logic for smart locker systems
-- Worked across device and serial-communication style integrations involving NFC readers, bill acceptors, card dispensers, and locker-control boards
-- Contributed backend functionality for hotel and flight booking systems using NestJS, PostgreSQL, and Redis
+- Built a hardware controller SDK for smart locker systems
+- Integrated NFC readers, bill acceptors, card dispensers and locker control boards over serial communications
+- Built backend services for hotel and flight booking using NestJS, PostgreSQL and Redis
 
-### Independent and Freelance Work
+**Back End Developer Intern**
+Feb 2024 – Jul 2024
 
-- Delivered freelance, academic, and self-directed projects across web, mobile, database, and systems-heavy use cases
-- Built across older PHP stacks and newer TypeScript-first architectures depending on project needs
-- Led startup-oriented builds from planning through implementation, deployment, and ongoing support
+- Completed a backend engineering internship before joining as a junior developer
 
-## Systems Notes
+### Independent Developer
 
-- Recent systems work includes a controller-led AI call runtime using Go orchestration, Python workers, REST and WebSocket ingress, and internal gRPC service boundaries across STT, VAD, routing, response, and TTS flows.
-- Other recurring work themes include internal operations tooling, server-management workflows, cloud delivery, and cost-conscious architecture for startup teams.
+Aug 2020 – Dec 2024
+
+- Delivered web, mobile and database applications end to end across freelance and academic projects
+- Worked across older PHP stacks and newer TypeScript-first architectures depending on project needs
+
+## Education
+
+Bachelor of Science in Information Technology, San Sebastian College – Recoletos de Cavite (Sep 2020 – Jun 2024)
 
 ## Professional Direction
 
-My strongest fit is still in DevOps-focused Full-Stack roles where I can help ship, deploy, operate, and improve systems end to end. I do best in environments that value practical engineering, steady ownership, and people who can adapt across roles without making a show out of it.
+My strongest fit is in roles that combine full stack development with cloud infrastructure ownership, where I can design, ship, deploy and operate systems end to end. I bring AI engineering as a working skill within that, with hands-on experience running self-hosted models in production.
