@@ -4,6 +4,12 @@ Full Stack Developer & Cloud Infrastructure Engineer & AI Engineer, based in Tre
 
 This document is the narrative reference for public-facing profile updates.
 
+## Public profiles
+
+[Portfolio](https://kyahjemz.github.io/) · [GitHub](https://github.com/KyahJemz) · [LinkedIn](https://www.linkedin.com/in/kyahjemz/) · [Résumé](https://kyahjemz.github.io/stephen-layson-resume.pdf)
+
+Other names include Stephen Regan James Layson, Stephen Regan James B. Layson, Stephen Layson, Stephen Regan James, KyahJemz and Tipen.
+
 ## Summary
 
 I design, build and operate production systems end to end: the architecture, the product and the infrastructure it runs on. I have been building software since 2020, starting on bare metal servers before moving into AWS.

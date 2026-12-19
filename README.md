@@ -1,4 +1,4 @@
-<h1 align="center">Stephen Regan James Layson</h1>
+<h1 align="center">Stephen Regan James Bacolod Layson</h1>
 
 <p align="center">
   <strong>Full Stack Developer &amp; Cloud Infrastructure Engineer · AI Engineer</strong><br />
@@ -6,16 +6,21 @@
 </p>
 
 <p align="center">
+  <a href="https://kyahjemz.github.io/"><img src="https://img.shields.io/badge/Portfolio-b3261a?style=flat-square" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/kyahjemz/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=flat-square" alt="LinkedIn" /></a>
   <a href="mailto:jameslayson.0@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=flat-square" alt="Email" /></a>
-  <a href="./srj-layson_12-20-26.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-0a0a0a?style=flat-square" alt="Resume"/></a>
+  <a href="https://kyahjemz.github.io/stephen-layson-resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-0a0a0a?style=flat-square" alt="Resume"/></a>
 </p>
 
 ---
 
-I design, build and operate production systems end to end: the architecture, the product and the infrastructure it runs on. I have been building software since 2020, starting on bare metal servers before moving into AWS, so I choose infrastructure by what the workload needs and what it costs.
+I go by Stephen Layson or Tipen, and I use KyahJemz online. You may also see my name written as Stephen Regan James Layson or Stephen Regan James B. Layson.
 
-Currently at **KOOYA!**, leading full stack delivery and AWS infrastructure across multiple products.
+I build web applications and run the infrastructure behind them. At **KOOYA!**, I lead full-stack delivery and AWS infrastructure across multiple products. My freelance work includes an offline point-of-sale system and a rewards platform that keeps each business’s data separate.
+
+I started on bare metal in 2020. Today I choose between AWS and simpler hosting based on what the product needs and what it costs to run.
+
+[Explore my portfolio](https://kyahjemz.github.io/) · [Selected projects](https://kyahjemz.github.io/#projects) · [Experience](https://kyahjemz.github.io/#experience)
 
 ## What I do
 
@@ -85,5 +90,6 @@ Bachelor of Science in Information Technology, San Sebastian College – Recolet
 
 ## Contact
 
+- Portfolio — [kyahjemz.github.io](https://kyahjemz.github.io/)
 - Email: jameslayson.0@gmail.com
 - LinkedIn: [linkedin.com/in/kyahjemz](https://www.linkedin.com/in/kyahjemz/)
